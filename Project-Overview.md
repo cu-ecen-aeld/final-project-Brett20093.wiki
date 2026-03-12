@@ -4,7 +4,9 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 # Overview
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
+## Door Opening Sensor with Display and Alarm
 
+I have recently been interested in making my own devices for home security. I would like to make a device that is meant for detecting if a safe, or any other sensitive area, has been opened. This device will use a magnetic reed switch to detect if the door moved, an alarm that can be optionally set by the user to go off if the reed switch trips, and an LCD display that displays the date and time of the last time that the door has been opened.
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
