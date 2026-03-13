@@ -6,27 +6,38 @@ TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 ## Door Opening Sensor with Display and Alarm
 
-I have recently been interested in making my own devices for home security. I would like to make a device that is meant for detecting if a safe, or any other sensitive area, has been opened. This device will use a magnetic reed switch to detect if the door moved, an alarm that can be optionally set by the user to go off if the reed switch trips, and an LCD display that displays the date and time of the last time that the door has been opened.
+I have recently been interested in making my own devices for home security. The goal of the project is to create a device that is meant for detecting if a safe, or any other sensitive area, has been opened. This device uses a magnetic reed switch to detect if the door moved, a buzzer that can be optionally set by the user to turn on if the reed switch trips, and an LCD display that displays the date and time of the last time that the door has been opened. The magnetic reed switch, buzzer, and LCD display will be connected to a Raspberry Pi 4B.
+
+The Raspberry Pi communicates with the LCD display through I2C, the magnetic reed switch through GPIO, and the buzzer through GPIO.
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+
+This project uses buildroot.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+- Raspberry Pi 4B
+- Magnetic reed switch
+- 16x2 LCD Display
+- Buzzer
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+N/A (TBD)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+
+Setting up, building, and running a buildroot project.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+- Using I2C to control an LCD display
+- Using GPIO as an input for the magnetic reed switch
+- Using GPIO as an output for the buzzer
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+
+No material will be used from previous courses.
 
 # Source Code Organization
 TBD: Modify the content below:
