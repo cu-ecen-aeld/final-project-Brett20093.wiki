@@ -40,20 +40,10 @@ Setting up, building, and running a buildroot project.
 No material will be used from previous courses.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-Brett20093
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Application and Device code will be hosted at https://github.com/Brett20093/ECEA-5307-Final-Project-Devices
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
