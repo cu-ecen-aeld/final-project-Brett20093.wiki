@@ -41,9 +41,10 @@ No material will be used from previous courses.
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-Brett20093
+Buildroot Repository will be hosted in [this repository](https://github.com/cu-ecen-aeld/final-project-Brett20093)
 
-Application and Device code will be hosted at https://github.com/Brett20093/ECEA-5307-Final-Project-Devices
+Application and Device code will be hosted in [this repository](https://github.com/Brett20093/ECEA-5307-Final-Project-Devices)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+
+[Schedule page](https://github.com/users/Brett20093/projects/1/views/1)
