@@ -7,13 +7,15 @@ I have recently been interested in making my own devices for home security. The 
 
 The Raspberry Pi communicates with the LCD display through I2C, the magnetic reed switch through GPIO, and the buzzer through GPIO.
 
+![Door Opening Sensor with Display and Alarm Diagram]<img width="2176" height="1991" alt="FinalProjectDiagram" src="https://github.com/user-attachments/assets/bb36645c-5e15-497e-9796-d69537824888" />
+
 # Target Build System
 
 This project uses buildroot.
 
 # Hardware Platform
 
-- Raspberry Pi 4B
+- Raspberry Pi 4 Model B
 - Magnetic reed switch
 - 16x2 LCD Display
 - Buzzer
