@@ -7,7 +7,7 @@ I had a deep freezer that recently broke down. I discovered that it stopped work
 The Raspberry Pi communicates with the LCD display through I2C, the temperature sensor through I2C, the magnetic reed switch through GPIO, and the buzzer through GPIO.
 
 <p align="center">
-<img width="2256" height="2308" alt="FinalProjectDiagram" src="https://github.com/user-attachments/assets/a45561b1-9a96-4379-85cc-ef656e5d1339" />
+<img width="800" height="800" alt="FinalProjectDiagram" src="https://github.com/user-attachments/assets/a45561b1-9a96-4379-85cc-ef656e5d1339" />
 </p>
 
 # Target Build System
