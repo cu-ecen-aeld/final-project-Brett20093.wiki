@@ -2,12 +2,12 @@
 
 ## Door Opening Sensor with Display and Alarm
 
-I have recently been interested in making my own devices for home security. The goal of the project is to create a device that is meant for detecting if a safe, or any other sensitive area, has been opened. This device uses a magnetic reed switch to detect if the door moved, a buzzer that can be optionally set by the user to turn on if the reed switch trips, and an LCD display that displays the date and time of the last time that the door has been opened. The magnetic reed switch, buzzer, and LCD display will be connected to a Raspberry Pi 4B.
+I had a deep freezer that recently broke down. I discovered that it stopped working once I opened the freezer door and found $300+ worth of meat had been spoiled. The goal of this project is to create a device that monitors the state of a deep freezer. It will sound an alarm when the temperature drops below a certain threshold. The device will also sound the alarm if the door has been opened for an extended period of time. This device uses a magnetic reed switch to detect if the door opened, a temperature sensor to monitor the freezer's internal temperature, an LCD display that displays the date and time of the last time that the door has been opened and the current temperature of the freezer. The magnetic reed switch, temperature sensor, buzzer, and LCD display will be connected to a Raspberry Pi 4B.
 
-The Raspberry Pi communicates with the LCD display through I2C, the magnetic reed switch through GPIO, and the buzzer through GPIO.
+The Raspberry Pi communicates with the LCD display through I2C, the temperature sensor through I2C, the magnetic reed switch through GPIO, and the buzzer through GPIO.
 
 <p align="center">
-<img width="500" height="490" alt="FinalProjectDiagram" src="https://github.com/user-attachments/assets/bb36645c-5e15-497e-9796-d69537824888" />
+<img width="2256" height="2308" alt="FinalProjectDiagram" src="https://github.com/user-attachments/assets/a45561b1-9a96-4379-85cc-ef656e5d1339" />
 </p>
 
 # Target Build System
@@ -18,6 +18,7 @@ This project uses buildroot.
 
 - Raspberry Pi 4 Model B
 - Magnetic reed switch
+- MCP9808 Temperature Sensor
 - 16x2 LCD Display
 - Buzzer
 
@@ -32,6 +33,7 @@ Setting up, building, and running a buildroot project.
 # New Content
 
 - Using I2C to control an LCD display
+- Using I2C to read the temperature from a temperature sensor
 - Using GPIO as an input for the magnetic reed switch
 - Using GPIO as an output for the buzzer
 
