@@ -50,3 +50,7 @@ Application and Device code will be hosted in [this repository](https://github.c
 # Schedule Page
 
 [Schedule page](https://github.com/users/Brett20093/projects/1/views/1)
+
+# Student Video Demo
+
+[Freezer Monitor Final Project Video](https://github.com/cu-ecen-aeld/final-project-Brett20093/wiki/Final-Project-Video)
